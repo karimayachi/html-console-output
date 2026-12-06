@@ -31,8 +31,8 @@
   },
   "homepage": "https://github.com/karimayachi/html-console-output#readme",
   "devDependencies": {
-    "@typescript-eslint/eslint-plugin": "^7.3.1",
-    "@typescript-eslint/parser": "^7.3.1",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
     "css-loader": "^6.10.0",
     "eslint": "^8.57.0",
     "style-loader": "^3.3.4",
